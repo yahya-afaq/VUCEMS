@@ -1,0 +1,10 @@
+# Organizer Views
+This folder contains views for event organizers.
+
+## Files to be created:
+- dashboard.blade.php - Organizer dashboard
+- events/index.blade.php - Manage events
+- events/create.blade.php - Create event
+- events/edit.blade.php - Edit event
+- events/show.blade.php - Event details
+- registrations/index.blade.php - Event registrations

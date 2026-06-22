@@ -1,0 +1,9 @@
+# Email Views
+This folder contains email templates for notifications.
+
+## Files to be created:
+- registration-confirmed.blade.php - Registration confirmation email
+- event-reminder.blade.php - Event reminder email
+- event-cancelled.blade.php - Event cancellation notification
+- event-updated.blade.php - Event update notification
+- welcome.blade.php - Welcome email for new users

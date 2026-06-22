@@ -1,0 +1,7 @@
+# Student Views
+This folder contains views for student users.
+
+## Files to be created:
+- dashboard.blade.php - Student dashboard
+- registrations/index.blade.php - Student's registrations
+- calendar/index.blade.php - Calendar view

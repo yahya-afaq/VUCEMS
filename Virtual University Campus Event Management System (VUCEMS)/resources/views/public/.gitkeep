@@ -1,0 +1,7 @@
+# Public Views
+This folder contains views accessible to all users (including guests).
+
+## Files to be created:
+- welcome.blade.php - Landing page
+- events/index.blade.php - Public event listing
+- events/show.blade.php - Public event details

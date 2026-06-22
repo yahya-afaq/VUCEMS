@@ -1,0 +1,15 @@
+# Admin Views
+This folder contains views for administrators.
+
+## Files to be created:
+- dashboard.blade.php - Admin dashboard
+- users/index.blade.php - User management
+- users/create.blade.php - Create user
+- users/edit.blade.php - Edit user
+- venues/index.blade.php - Venue management
+- venues/create.blade.php - Create venue
+- venues/edit.blade.php - Edit venue
+- categories/index.blade.php - Category management
+- categories/create.blade.php - Create category
+- categories/edit.blade.php - Edit category
+- reports/index.blade.php - Reports and analytics
